@@ -1,0 +1,41 @@
+<div class="main">
+  <div class="filter">
+    <form>
+      <div class="form-group">
+        <label>Filtre par employeur</label>
+        <input type="text" />
+      </div>
+      <div class="form-group">
+        <label>Filtre par annee</label>
+        <div class="select-wrapper">
+          <select class="select">
+            @for (year of years; track year) {
+              <option value="{{ year }}">{{ year }}</option>
+            }
+          </select>
+        </div>
+      </div>
+      <div>
+        <div class="form-group">
+          <label>Date debut</label>
+          <input type="date" />
+        </div>
+
+        <div class="form-group">
+          <label>Date fin</label>
+          <input type="date" />
+        </div>
+      </div>
+      <div class="form-group">
+        <button>Impression REP</button>
+      </div>
+      <div class="form-group">
+        <button>Reinitialiser</button>
+      </div>
+      <div class="form-group">
+        <button>Exporter</button>
+      </div>
+    </form>
+  </div>
+  <app-table [columns]="columns" [data]="journals"></app-table>
+</div>

@@ -1,1 +1,105 @@
-/* You can add global styles to this file, and also import other style files */
+@import '@fortawesome/fontawesome-free/css/all.css';
+
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+}
+
+.tab {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  padding: 15px 0;
+  margin: 0 0 15px 0;
+  justify-content: center;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+  .tab-item {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 12px 22px;
+    cursor: pointer;
+    font-weight: 500;
+    color: #fff;
+    border-bottom: 3px solid transparent;
+    clip-path: polygon(10% 0%, 90% 0%, 100% 50%, 90% 100%, 10% 100%, 0% 50%);
+
+    transition: all 0.25s ease;
+  }
+
+  .tab-item:hover {
+    color: #fff;
+    background-color: rgb(5, 5, 66);
+  }
+
+  .tab-item.active {
+    background-color: rgb(5, 5, 66);
+    font-weight: 600;
+  }
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  .filter {
+    border-top: rgba(0, 0, 0, 0.9);
+    form {
+      display: flex;
+      gap: 10px;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+  }
+}
+
+input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+input:focus {
+  border-color: rgb(5, 5, 66);
+  box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.1);
+}
+// select {
+//   width: 100%;
+//   padding: 10px 14px;
+//   border: 1px solid #ddd;
+//   border-radius: 8px;
+//   font-size: 14px;
+//   background: white;
+//   outline: none;
+//   cursor: pointer;
+//   transition: all 0.2s ease;
+//   background-color: #1976d2;
+//   /* remove default arrow (important) */
+//   appearance: none;
+//   -webkit-appearance: none;
+//   -moz-appearance: none;
+// }
+/* Placeholder */
+input::placeholder {
+  color: #aaa;
+}
+
+button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}

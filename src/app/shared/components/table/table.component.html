@@ -1,0 +1,52 @@
+<table class="table">
+  <thead class="header">
+    <tr>
+      @for (col of columns(); track col) {
+        <th (click)="sort(col)">
+          {{ col.headerText }}
+          @if (col.sortDirection === 'asc') {
+            <i class="fa-solid fa-arrow-up"></i>
+          }
+          @if (col.sortDirection === 'desc') {
+            <i class="fa-solid fa-arrow-dow"></i>
+          }
+          @if (col.sortDirection === '') {
+            <i class="fa-solid fa-arrow-up"></i>
+            <i class="fa-solid fa-arrow-down"></i>
+          }
+        </th>
+      }
+    </tr>
+  </thead>
+  <tbody>
+    @if (data().length >= 0) {
+      @for (item of sortedData(); track item) {
+        <tr>
+          @for (col of columns(); track col) {
+            @if (col.columnType !== 'action') {
+              <td>{{ col.field ? item[col.field] : '' }}</td>
+            } @else {
+              <td>
+                @for (action of col.actions; track action) {
+                  <button (click)="actionClick(action, item)">{{ action.label }}</button>
+                }
+              </td>
+            }
+          }
+        </tr>
+      }
+    }
+  </tbody>
+</table>
+<div class="pagination-controls">
+  <div>
+    <button><i class="fa-solid fa-chevron-left"></i></button>
+    <span>{{ currentPage }} of {{ totalPages }} </span>
+    <button><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+  <select>
+    @for (item of pageContentSize; track item) {
+      <option value="{{ item }}">{{ item }}</option>
+    }
+  </select>
+</div>

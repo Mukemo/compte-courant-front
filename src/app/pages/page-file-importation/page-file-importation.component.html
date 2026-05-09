@@ -1,0 +1,14 @@
+<div class="main">
+  <h2>Importation Fichier</h2>
+  <form>
+    <div>
+      <select>
+        @for (item of companyTypes; track item) {
+          <option value="{{ item }}">{{ item }}</option>
+        }
+      </select>
+    </div>
+    <input type="file" accept="{{ extensions }}" />
+    <button type="submit">Soumettre</button>
+  </form>
+</div>

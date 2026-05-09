@@ -1,0 +1,62 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table thead {
+  background: #f5f7fa;
+  font-size: 11px;
+}
+
+.table th {
+  text-align: left;
+  padding: 10px;
+  color: #555;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.table td {
+  padding: 2px;
+  border-bottom: 1px solid #eee;
+  vertical-align: left;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+i.fa-solid {
+  font-size: 9px;
+}
+
+.table tbody tr:hover {
+  background: #fafafa;
+}
+
+.select {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: #1976d2;
+  /* remove default arrow (important) */
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+/* Focus effect */
+.select:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.1);
+}
+
+.pagination-controls {
+  margin-top: 20px;
+  gap: 10px;
+  display: flex;
+  justify-content: flex-end;
+}

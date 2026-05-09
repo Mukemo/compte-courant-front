@@ -1,0 +1,38 @@
+.menu {
+  padding: 10px;
+  background-color: rgb(5, 5, 66);
+  color: white;
+  display: flex;
+
+  justify-content: space-between;
+  a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+  }
+  nav {
+    display: flex;
+    gap: 20px;
+    .profil {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      .menu-profil {
+        padding: 20px 15px;
+        top: 25px;
+        left: -35px;
+        background-color: rgb(5, 5, 66);
+        font-weight: bold;
+        position: absolute;
+        ul {
+          background-color: red;
+          list-style: none;
+          li {
+            font-weight: 800;
+            list-style: none;
+          }
+        }
+      }
+    }
+  }
+}

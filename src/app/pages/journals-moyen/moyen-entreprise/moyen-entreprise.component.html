@@ -1,0 +1,24 @@
+<div>
+  <div>
+    <ul class="tab">
+      @for (item of tabs; track item) {
+        <li (click)="selectTab(item.id)" class="tab-item" [class.active]="selectedTab === item.id">
+          {{ item.label }}
+        </li>
+      }
+    </ul>
+  </div>
+  <div>
+    @switch (selectedTab) {
+      @case ('fiche_individuel') {
+        <app-fiche-individuel />
+      }
+      @case ('journal_a_percevoir') {
+        <app-journal-percevoir />
+      }
+      @case ('journal_percu') {
+        <app-journal-percu />
+      }
+    }
+  </div>
+</div>

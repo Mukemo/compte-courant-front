@@ -1,0 +1,26 @@
+<dialog [open]="true">
+  <h2>Utilisateur details</h2>
+  <form>
+    <div>
+      <label>First name:"</label>
+      <input />
+    </div>
+    <div>
+      <label>First name:"</label>
+      <input />
+    </div>
+    <div>
+      <label>Nom Utilisateur:"</label>
+      <input />
+    </div>
+    <button>Enregistrer</button>
+  </form>
+</dialog>
+<div class="main">
+  <div>
+    <button>Ajouter utilisateur</button>
+  </div>
+  <div>
+    <app-table [columns]="userheaders" [data]="users"></app-table>
+  </div>
+</div>
